@@ -1,0 +1,25 @@
+# module comment
+module(
+    name = "test-bazel-highs",
+    version = "0.0.1",
+)
+
+# # see https://registry.bazel.build/
+bazel_dep(
+    name = "highs", 
+    version = "1.11.0")
+
+local_path_override(
+    module_name = "highs",
+    path = "C:\\Users\\galab\\code\\HiGHS",
+)
+
+bazel_dep(
+    name = "bazel_skylib",
+    version = "1.7.1",
+)
+
+bazel_dep(
+    name = "rules_cc",
+    version = "0.1.2",
+)
